@@ -909,7 +909,8 @@
    "saves": 0,
    "saves_paid": 0,
    "follows": 0,
-   "follows_paid": 0
+   "follows_paid": 0,
+   "target": 500
   },
   {
    "brand": "Simplylife",
@@ -931,7 +932,8 @@
    "saves": 2,
    "saves_paid": 2,
    "follows": 1,
-   "follows_paid": 1
+   "follows_paid": 1,
+   "target": 2500
   },
   {
    "brand": "Simplylife",
@@ -975,7 +977,8 @@
    "saves": 0,
    "saves_paid": null,
    "follows": 0,
-   "follows_paid": null
+   "follows_paid": null,
+   "target": 500
   },
   {
    "brand": "Chapter",
@@ -997,7 +1000,8 @@
    "saves": 0,
    "saves_paid": null,
    "follows": 0,
-   "follows_paid": null
+   "follows_paid": null,
+   "target": 2500
   },
   {
    "brand": "Central Table",
@@ -1041,7 +1045,8 @@
    "saves": 2,
    "saves_paid": null,
    "follows": 1,
-   "follows_paid": null
+   "follows_paid": null,
+   "target": 2500
   }
  ],
  "insights": [
