@@ -19,7 +19,7 @@ h1{font-size:clamp(26px,4vw,38px);line-height:1.12;font-weight:700;letter-spacin
 .num{font-size:34px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:12px 0 2px}
 .num small{font-size:14px;font-weight:500;color:#AEBBD2;margin-left:6px}
 .up{display:inline-block;background:rgba(143,209,158,.18);color:#A9E6B6;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px}
-.tmut{color:#AEBBD2;font-size:12.5px;margin-left:6px}
+.tmut{display:block;color:#AEBBD2;font-size:11.5px;margin-top:6px}.tile .up{margin:2px 6px 2px 0}
 nav{position:sticky;top:0;z-index:5;margin:16px -4px 0;padding:10px 4px;background:rgba(247,244,239,.86);backdrop-filter:blur(10px);display:flex;gap:8px;flex-wrap:wrap}
 nav a{font-size:13px;font-weight:600;color:var(--navy);text-decoration:none;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);transition:.15s}
 nav a:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -88,7 +88,7 @@ var B=D.brands,BR=['Simplylife','Chapter','Central Table'],CO={'Simplylife':'#7A
 $('rds').src=LG.RDS;$('upd').textContent=D.updated?'Data last updated: '+D.updated:'';
 $('sub').textContent=D.subtitle||'';
 function logo(b){var c=el('div','chip'),i=document.createElement('img');i.src=LG[b];i.alt=b;if(b==='Simplylife')i.style.height='20px';c.appendChild(i);return c}
-B.forEach(function(d){var t=el('div','tile');t.appendChild(logo(d.brand));var n=el('div','num',N(d.followers));n.appendChild(el('small','','from '+N(d.followers_start)));t.appendChild(n);var r=el('div');r.appendChild(el('span','up','+'+d.net_growth+' net ('+(d.net_growth/d.followers_start*100).toFixed(1)+'%)'));r.appendChild(el('span','tmut',d.gross_follows+' gross follows, 23 Jul to '+(D.followers_asof||'14 Nov')));t.appendChild(r);$('tiles').appendChild(t)});
+B.forEach(function(d){var t=el('div','tile');t.appendChild(logo(d.brand));var n=el('div','num',N(d.followers));n.appendChild(el('small','','from '+N(d.followers_start)));t.appendChild(n);var r=el('div');r.appendChild(el('span','up','Net growth +'+d.net_growth+' ('+(d.net_growth/d.followers_start*100).toFixed(1)+'%)'));r.appendChild(el('span','up','Gross growth +'+d.gross_follows+' ('+(d.gross_follows/d.followers_start*100).toFixed(1)+'%)'));r.appendChild(el('span','tmut','23 Jul to '+(D.followers_asof||'14 Dec')+'. Net = followers now minus start; gross = new follows only, before unfollows.'));t.appendChild(r);$('tiles').appendChild(t)});
 (D.insights||[]).forEach(function(x,i){var c=el('div','card ins');c.appendChild(el('b','',i+1));c.appendChild(el('p','',x));$('ins').appendChild(c)});
 BR.forEach(function(b){var s=el('span');s.innerHTML='<span class="sw" style="background:'+CO[b]+'"></span>'+b;$('leg').appendChild(s)});
 var months=['2026-07','2026-08','2026-09','2026-10','2026-11','2026-12'],ml={'2026-07':'Jul (from 23 Jul)','2026-08':'Aug','2026-09':'Sep','2026-10':'Oct','2026-11':'Nov','2026-12':'Dec (to '+(D.followers_asof||'14 Dec')+')'},sl={'2026-07':'Jul','2026-08':'Aug','2026-09':'Sep','2026-10':'Oct','2026-11':'Nov','2026-12':'Dec'};
