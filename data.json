@@ -1,9 +1,9 @@
 {
- "updated": "14 Dec 2026",
+ "updated": "15 Dec 2026",
  "brands": [
   {
    "brand": "Simplylife",
-   "followers": 3130,
+   "followers": 3133,
    "followers_approx": false,
    "budget": 24000,
    "spent": 9931.63,
@@ -16,14 +16,14 @@
    "stories_contracted": 24,
    "stories_delivered": 2,
    "followers_start": 2890,
-   "net_growth": 240,
+   "net_growth": 243,
    "gross_follows": 168,
    "planned_static": 2,
    "planned_video": 0
   },
   {
    "brand": "Chapter",
-   "followers": 867,
+   "followers": 869,
    "followers_approx": false,
    "budget": 24000,
    "spent": 9454.68,
@@ -36,14 +36,14 @@
    "stories_contracted": 24,
    "stories_delivered": 3,
    "followers_start": 815,
-   "net_growth": 52,
+   "net_growth": 54,
    "gross_follows": 62,
    "planned_static": 2,
    "planned_video": 0
   },
   {
    "brand": "Central Table",
-   "followers": 764,
+   "followers": 763,
    "followers_approx": false,
    "budget": 24000,
    "spent": 10981.21,
@@ -56,7 +56,7 @@
    "stories_contracted": 24,
    "stories_delivered": 7,
    "followers_start": 721,
-   "net_growth": 43,
+   "net_growth": 42,
    "gross_follows": 75,
    "planned_static": 1,
    "planned_video": 0
@@ -1050,13 +1050,13 @@
   }
  ],
  "insights": [
-  "All three accounts keep growing: since 23 Jul Simplylife is +240 (to 3,130, +8.3%), Chapter +52 (to 867, +6.4%) and Central Table +43 (to 764, +6.0%). Simplylife alone added 131 followers between 24 Nov and 14 Dec.",
+  "All three accounts keep growing: since 23 Jul Simplylife is +243 (to 3,133, +8.4%), Chapter +54 (to 869, +6.6%) and Central Table +42 (to 763, +5.8%). Simplylife alone added about 134 followers since 24 Nov.",
   "Simplylife's unboosted 25 Nov Cityplaza post is the standout: 10.4K reach organically, 81 shares and 76 follows, against the 1 to 5 follows a typical boosted post brings. New-shop news travels well without ad support.",
   "Reels do the heavy lifting on reach and follows. The 8 completed boosted reels averaged about 15,500 reach and 8.6 follows each, against about 6,900 reach and 1.8 follows for static posts, at roughly 3.5x the cost per post (about HK$1,750 vs HK$500).",
   "The 23 Jul launch reels delivered the biggest reach (Simplylife 39.7K, Chapter 24.0K, Central Table 22.7K). Central Table static posts have slipped from 7.6K to 12.5K reach in Jul to Aug to 1.9K to 3.8K in Oct to Nov (2.2K for 27 Nov), at the same boost spend per post.",
   "Engagement rate (engagement divided by reach) is highest at Central Table (about 8.2% on average), with its 29 Oct static at 18.3%; Chapter's 5 Nov carousel (13.2%) and 27 Oct reel (13.0%) also stand out. Simplylife's average has risen to about 4.5% thanks to the Cityplaza post.",
   "Apart from that Simplylife post, nearly all reach is paid (96 to 97% for Chapter and Central Table), so results follow boost spend closely. Budget used is 41% for Simplylife, 39% for Chapter and 46% for Central Table, as of 14 Dec. The December reels and posts are still collecting data and are not in these averages."
  ],
- "subtitle": "Simplylife, Chapter & Central Table. Instagram, 23 Jul to 14 Dec 2026. Boost spend is as of 14 Dec (campaigns from 9 to 14 Dec are still running, so those posts are still building) and monthly gross follows are as of 14 Nov. Amounts in HK$. Boost spend is shown as client cost, 10% A/C inclusive.",
+ "subtitle": "Simplylife, Chapter & Central Table. Instagram, 23 Jul to 15 Dec 2026. Boost spend is as of 14 Dec (campaigns from 9 to 14 Dec are still running, so those posts are still building) and monthly gross follows are as of 14 Nov. Amounts in HK$. Boost spend is shown as client cost, 10% A/C inclusive.",
  "followers_asof": "14 Nov"
 }
