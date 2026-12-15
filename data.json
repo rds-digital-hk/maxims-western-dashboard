@@ -17,7 +17,7 @@
    "stories_delivered": 2,
    "followers_start": 2890,
    "net_growth": 243,
-   "gross_follows": 168,
+   "gross_follows": 324,
    "planned_static": 2,
    "planned_video": 0
   },
@@ -37,7 +37,7 @@
    "stories_delivered": 3,
    "followers_start": 815,
    "net_growth": 54,
-   "gross_follows": 62,
+   "gross_follows": 79,
    "planned_static": 2,
    "planned_video": 0
   },
@@ -57,7 +57,7 @@
    "stories_delivered": 7,
    "followers_start": 721,
    "net_growth": 42,
-   "gross_follows": 75,
+   "gross_follows": 88,
    "planned_static": 1,
    "planned_video": 0
   }
@@ -86,7 +86,7 @@
   {
    "brand": "Central Table",
    "month": "2026-11",
-   "gross_follows": 8
+   "gross_follows": 15
   },
   {
    "brand": "Simplylife",
@@ -111,7 +111,7 @@
   {
    "brand": "Simplylife",
    "month": "2026-11",
-   "gross_follows": 16
+   "gross_follows": 116
   },
   {
    "brand": "Chapter",
@@ -136,7 +136,22 @@
   {
    "brand": "Chapter",
    "month": "2026-11",
-   "gross_follows": 9
+   "gross_follows": 15
+  },
+  {
+   "brand": "Simplylife",
+   "month": "2026-12",
+   "gross_follows": 56
+  },
+  {
+   "brand": "Chapter",
+   "month": "2026-12",
+   "gross_follows": 11
+  },
+  {
+   "brand": "Central Table",
+   "month": "2026-12",
+   "gross_follows": 6
   }
  ],
  "posts": [
@@ -1057,6 +1072,6 @@
   "Engagement rate (engagement divided by reach) is highest at Central Table (about 8.2% on average), with its 29 Oct static at 18.3%; Chapter's 5 Nov carousel (13.2%) and 27 Oct reel (13.0%) also stand out. Simplylife's average has risen to about 4.5% thanks to the Cityplaza post.",
   "Apart from that Simplylife post, nearly all reach is paid (96 to 97% for Chapter and Central Table), so results follow boost spend closely. Budget used is 41% for Simplylife, 39% for Chapter and 46% for Central Table, as of 14 Dec. The December reels and posts are still collecting data and are not in these averages."
  ],
- "subtitle": "Simplylife, Chapter & Central Table. Instagram, 23 Jul to 15 Dec 2026. Boost spend is as of 14 Dec (campaigns from 9 to 14 Dec are still running, so those posts are still building) and monthly gross follows are as of 14 Nov. Amounts in HK$. Boost spend is shown as client cost, 10% A/C inclusive.",
- "followers_asof": "14 Nov"
+ "subtitle": "Simplylife, Chapter & Central Table. Instagram, 23 Jul to 15 Dec 2026. Boost spend is as of 14 Dec (campaigns from 9 to 14 Dec are still running, so those posts are still building) and monthly gross follows are as of 14 Dec (December is a part month). Amounts in HK$. Boost spend is shown as client cost, 10% A/C inclusive.",
+ "followers_asof": "14 Dec"
 }
